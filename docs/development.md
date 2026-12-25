@@ -39,3 +39,10 @@
 В Git входят исходники, сценарии сборки и документация. Папки `runtime/`, `profiles/`, `work/` и локальные бинарники игнорируются. Перед отправкой изменений проверьте `git status --short` и `git diff --cached --stat`. Не добавляйте ключи ADB, файлы пользовательских раскладок или содержимое экрана устройства.
 
 Зависимости загружаются из проекта [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy). Исходники и условия использования библиотек доступны в проектах [FFmpeg](https://ffmpeg.org/legal.html), [SDL](https://www.libsdl.org/license.php) и [Android SDK Platform Tools](https://developer.android.com/tools/releases/platform-tools).
+
+## Файлы GitHub
+
+- `.github/ISSUE_TEMPLATE/` содержит формы для вопросов, ошибок и предложений. Для конфиденциальных обращений см. [SECURITY.md](../SECURITY.md).
+- `.github/workflows/build.yml` проверяет сборку Windows x64 без телефона. Запуск из Actions не публикует сборки и не заменяет тест на устройстве.
+- [Главную страницу](../index.html) и [страницу загрузки](../download.html) можно открыть локально после распаковки проекта. Стили находятся в `style.css`, изображения в `docs/images/`. Сайт не требует отдельной сборки. Публикация через GitHub Pages настраивается владельцем отдельно.
+- При изменении зависимостей сверьте хеш, версию протокола и [NOTICE](../NOTICE). Не включайте локальную папку runtime в архив исходников.

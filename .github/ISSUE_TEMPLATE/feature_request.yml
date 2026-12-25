@@ -1,0 +1,25 @@
+name: Предложение
+description: Предложить изменение
+title: "[Предложение] "
+body:
+  - type: markdown
+    attributes:
+      value: "Не публикуйте личные данные и вывод adb devices. Об уязвимостях сообщайте по инструкции в [SECURITY.md](https://github.com/mihailkushniruk/ADBemulator/blob/main/SECURITY.md)."
+  - type: textarea
+    id: field0
+    attributes:
+      label: Какую задачу нужно решить
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: Как должно работать
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: Что пробовали сейчас
+    validations:
+      required: false

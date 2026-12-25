@@ -1,0 +1,31 @@
+name: Ошибка
+description: Сообщить о сбое приложения
+title: "[Ошибка] "
+body:
+  - type: markdown
+    attributes:
+      value: "Не публикуйте личные данные и вывод adb devices. Об уязвимостях сообщайте по инструкции в [SECURITY.md](https://github.com/mihailkushniruk/ADBemulator/blob/main/SECURITY.md)."
+  - type: textarea
+    id: field0
+    attributes:
+      label: Версии Windows, Android и коммит ADB Play
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: Как воспроизвести, шаг за шагом
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: Что ожидалось и что произошло
+    validations:
+      required: false
+  - type: textarea
+    id: field3
+    attributes:
+      label: Для видео укажите USB или Wi-Fi, разрешение, битрейт и FPS
+    validations:
+      required: false

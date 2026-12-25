@@ -1,0 +1,26 @@
+name: Windows build
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  compile:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Build Windows x64
+        shell: cmd
+        run: build.cmd
+      - name: Check output
+        shell: powershell
+        run: |
+          foreach ($file in 'ADBPlay.exe','runtime/adb.exe','runtime/scrcpy-server','LICENSE','NOTICE') {
+            if (!(Test-Path -LiteralPath $file -PathType Leaf)) { throw "Missing $file" }
+          }

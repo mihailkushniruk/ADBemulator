@@ -1,0 +1,19 @@
+name: Вопрос
+description: Получить помощь по настройке
+title: "[Вопрос] "
+body:
+  - type: markdown
+    attributes:
+      value: "Не публикуйте личные данные и вывод adb devices. Об уязвимостях сообщайте по инструкции в [SECURITY.md](https://github.com/mihailkushniruk/ADBemulator/blob/main/SECURITY.md)."
+  - type: textarea
+    id: field0
+    attributes:
+      label: Что хотите настроить
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: Что уже попробовали
+    validations:
+      required: true
